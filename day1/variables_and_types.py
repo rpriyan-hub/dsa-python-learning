@@ -8,7 +8,7 @@
 a = 15          # integer
 b = 4.5         # float
 
-print(a + b)    # addition → 13.5
+print(a + b)    # addition → 19.5
 print(a // b)   # floor division (removes decimal)
 print(a % 3)    # modulus (gives remainder)
 
